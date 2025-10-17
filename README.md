@@ -1,6 +1,6 @@
 # TumorInfiltrationModel
 
-This repository contains code for running a **microscopic tumor presence (MTP)** model based on the publication *[add citation or DOI once available]*.
+This repository contains code for running a **microscopic tumor presence (MTP)** model based on the publication *Probabilistic Clinical Target Definition with Nearest Neighbor Correlation*.
 
 The simulations can be executed using **CUDA** or **C++** implementations.
 
@@ -33,7 +33,7 @@ python run_CMP_model_2D.py
 
 To run the CMP model in 3D:
 
-Download the GTV and prostate data files from [add download link].
+Download the GTV and prostate data files from [https://drive.google.com/drive/folders/1JS4AE_O_Iynoq18s2h4MehCWmYSgOFgl?usp=sharing].
 
 Save them in the following directory:
 
@@ -50,7 +50,7 @@ You can download the original dataset here:
 
 To run the VMP model in 3D:
 
-Download the GTV and breast data files from [add download link].
+Download the GTV and breast data files from [https://drive.google.com/drive/folders/1UgMTl9n0jqNiXJo2XwcAou2FlqlGq5U0?usp=sharing].
 
 Save them in the following directory:
 
